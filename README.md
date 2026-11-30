@@ -1,0 +1,172 @@
+# 🎙️ DukaanVoice AI
+
+<p align="center">
+  <strong>Your Shop. Your Language. Your Voice.</strong><br/>
+  A voice-first AI business assistant built to help India's local shops manage everyday operations with less friction.
+</p>
+
+<p align="center">
+  <a href="https://dukaan-voice-alpha.vercel.app/"><img src="https://img.shields.io/badge/🚀%20Live%20Demo-Open%20App-orange?style=for-the-badge" alt="Live Demo"/></a>
+  <a href="https://github.com/thakurakshat1008-coder/Dukaan-Voice"><img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Voice--First-blueviolet?style=flat-square"/>
+  <img src="https://img.shields.io/badge/India-Kirana%20%26%20Local%20Retail-orange?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Interface-Hindi%20%7C%20Hinglish%20%7C%20English-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Status-Prototype%2FDemo-success?style=flat-square"/>
+</p>
+
+---
+
+## 🌟 What is DukaanVoice AI?
+
+**DukaanVoice AI** is a voice-first, AI-assisted shop management concept designed around the day-to-day needs of small retailers, kirana stores and local merchants. The goal is to make common business workflows easier to interact with—especially for people who prefer speaking in their own language over navigating complex software.
+
+Instead of treating shop management as a collection of complicated forms, DukaanVoice aims to make it conversational: speak or type a request, review what the assistant understood, and then confirm the action.
+
+> **Designed for local commerce:** practical workflows, accessible language, and a simple experience.
+
+## 🚀 Try the application
+
+| | |
+|---|---|
+| **Live application** | [dukaan-voice-alpha.vercel.app](https://dukaan-voice-alpha.vercel.app/) |
+| **Source code** | [GitHub repository](https://github.com/thakurakshat1008-coder/Dukaan-Voice) |
+
+---
+
+## ✨ Product highlights
+
+> Feature descriptions below represent the product vision and the workflows implemented or demonstrated in the application. Availability may vary by deployed version.
+
+- 🎤 **Voice-first interaction** — make business workflows more natural using voice input.
+- 🌐 **Multilingual experience** — designed for Hindi, Hinglish and English-speaking shopkeepers.
+- 📦 **Inventory management** — organize products and stock information.
+- 🧾 **Sales workflows** — help record and review sales.
+- 🤝 **Digital Khata** — manage customer credit/udhaar and payment records.
+- 📊 **Business insights** — turn business activity into understandable summaries.
+- 🧠 **AI-assisted understanding** — translate natural language requests into structured actions for review.
+- 📱 **Merchant-focused UX** — prioritize approachable controls and clarity over complicated POS interfaces.
+
+## 🧑‍🍳 Designed for everyday retail workflows
+
+### 📦 Inventory
+Keep product details and stock information organized, and make stock-related tasks easier to manage.
+
+### 🛒 Sales
+Support common sales-recording workflows and make business activity easier to review.
+
+### 🤝 Digital Khata (उधार)
+Help merchants keep track of customer credit, repayments and outstanding balances.
+
+### 🎙️ Voice assistant
+Interact naturally through speech or text. The intended flow is to review the assistant's interpretation before confirming important operations.
+
+### 📈 Insights
+Present useful summaries of shop activity in a more approachable way.
+
+---
+
+## 🖼️ Screenshots & product preview
+
+<p align="center">
+  <a href="https://dukaan-voice-alpha.vercel.app/">
+    <img src="https://placehold.co/1200x650/111827/FFFFFF?text=DukaanVoice+AI%0AOpen+the+Live+Demo+to+Explore" alt="DukaanVoice AI demo preview banner" width="100%"/>
+  </a>
+</p>
+
+<sub>Preview banner—not a captured application screenshot. Open the live demo for the current UI.</sub>
+
+### Add real screenshots to the repository
+
+For a polished GitHub README, save screenshots from your own deployed app into an `assets/screenshots/` folder and replace the placeholders below:
+
+| Screen | Suggested filename |
+|---|---|
+| Main dashboard | `assets/screenshots/dashboard.png` |
+| Voice assistant | `assets/screenshots/voice-assistant.png` |
+| Inventory | `assets/screenshots/inventory.png` |
+| Khata | `assets/screenshots/khata.png` |
+| Insights | `assets/screenshots/insights.png` |
+
+Once uploaded, uncomment or add image embeds like:
+
+```md
+![Dashboard](assets/screenshots/dashboard.png)
+![Voice Assistant](assets/screenshots/voice-assistant.png)
+![Inventory](assets/screenshots/inventory.png)
+![Digital Khata](assets/screenshots/khata.png)
+```
+
+---
+
+## 🗣️ Example voice interactions
+
+These are illustrative examples of the type of natural-language workflow the product is designed to support:
+
+- “Aaj ki sales ka summary batao.”
+- “Maggi ka stock check karo.”
+- “Ramesh ke khate mein payment add karo.”
+- “Low-stock products dikhao.”
+
+<sub>Examples are illustrative, not a guarantee that every phrase is supported by every deployment.</sub>
+
+---
+
+## 🧭 Experience philosophy
+
+1. **Speak naturally** — avoid unnecessary typing when voice is convenient.
+2. **Understand in context** — interpret a request with relevant business context.
+3. **Review before committing** — give the merchant an opportunity to inspect and correct details.
+4. **Keep it simple** — make everyday retail workflows approachable.
+
+---
+
+## 🛠️ Technology
+
+The deployed application's exact technology and configuration should be confirmed against the repository's source files. This README intentionally avoids guessing the stack or claiming unverified integrations.
+
+---
+
+## 🔐 Responsible use & data
+
+- Review information before confirming business actions.
+- Avoid entering unnecessary personal or sensitive customer information.
+- Use the deployed application only for data you have permission to manage.
+- AI-generated interpretations should be checked before being used for real business records.
+
+---
+
+## 🗺️ Roadmap ideas
+
+- [ ] Expand multilingual voice experiences
+- [ ] Improve voice-command clarification and confirmation
+- [ ] More accessible, low-friction merchant UI
+- [ ] Business analytics and actionable summaries
+- [ ] Helpful inventory alerts
+- [ ] Exportable business reports
+- [ ] Mobile-first refinements
+- [ ] User feedback and usability testing with local merchants
+
+<sub>Roadmap items are ideas and may not be implemented yet.</sub>
+
+---
+
+## 🏁 Hackathon project
+
+DukaanVoice AI explores how voice interfaces and AI can make software more accessible for India's small-business ecosystem. The project is focused on practical, familiar tasks and an experience that feels easier to use in the real world.
+
+**Explore the demo:** [Launch DukaanVoice AI](https://dukaan-voice-alpha.vercel.app/)
+
+---
+
+## 🤝 Feedback
+
+Feedback, ideas and suggestions for improving the experience are welcome. Try the demo and share what could make it more useful for a local merchant.
+
+---
+
+<p align="center">
+  <strong>🎙️ DukaanVoice AI — Your Shop. Your Language. Your Voice.</strong>
+</p>
