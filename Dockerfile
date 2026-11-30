@@ -2,7 +2,10 @@
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY package.json bun.lock ./
-RUN npm install
+# Vite 8 currently declares an optional peer range that conflicts with the
+# esbuild version in this project's package.json. Use npm's legacy peer
+# resolution for this container build without modifying application dependencies.
+RUN npm install --legacy-peer-deps
 COPY . .
 RUN npm run build
 
