@@ -74,34 +74,28 @@ Present useful summaries of shop activity in a more approachable way.
 
 ## 🖼️ Screenshots & product preview
 
+The following illustrations are stored in the repository's `assets/` folder and use direct raw-file image links so GitHub can render them reliably.
+
 <p align="center">
-  <a href="https://dukaan-voice-alpha.vercel.app/">
-    <img src="https://placehold.co/1200x650/111827/FFFFFF?text=DukaanVoice+AI%0AOpen+the+Live+Demo+to+Explore" alt="DukaanVoice AI demo preview banner" width="100%"/>
-  </a>
+  <img src="https://raw.githubusercontent.com/thakurakshat1008-coder/Dukaan-Voice/main/assets/dukaanvoice-dashboard.svg" alt="DukaanVoice AI dashboard preview" width="100%"/>
 </p>
 
-<sub>Preview banner—not a captured application screenshot. Open the live demo for the current UI.</sub>
+<p align="center"><strong>Dashboard preview</strong></p>
 
-### Add real screenshots to the repository
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/thakurakshat1008-coder/Dukaan-Voice/main/assets/dukaanvoice-voice.svg" alt="DukaanVoice AI voice assistant illustration" width="100%"/>
+      <br/><strong>Voice assistant</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/thakurakshat1008-coder/Dukaan-Voice/main/assets/dukaanvoice-khata.svg" alt="DukaanVoice AI digital khata illustration" width="100%"/>
+      <br/><strong>Digital Khata</strong>
+    </td>
+  </tr>
+</table>
 
-For a polished GitHub README, save screenshots from your own deployed app into an `assets/screenshots/` folder and replace the placeholders below:
-
-| Screen | Suggested filename |
-|---|---|
-| Main dashboard | `assets/screenshots/dashboard.png` |
-| Voice assistant | `assets/screenshots/voice-assistant.png` |
-| Inventory | `assets/screenshots/inventory.png` |
-| Khata | `assets/screenshots/khata.png` |
-| Insights | `assets/screenshots/insights.png` |
-
-Once uploaded, uncomment or add image embeds like:
-
-```md
-![Dashboard](assets/screenshots/dashboard.png)
-![Voice Assistant](assets/screenshots/voice-assistant.png)
-![Inventory](assets/screenshots/inventory.png)
-![Digital Khata](assets/screenshots/khata.png)
-```
+<sub>These are repository-hosted product illustrations/previews, not independently captured screenshots of the live deployment.</sub>
 
 ---
 
