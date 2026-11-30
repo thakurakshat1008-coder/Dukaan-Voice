@@ -174,3 +174,60 @@ Feedback, ideas and suggestions for improving the experience are welcome. Try th
 <p align="center">
   <strong>🎙️ DukaanVoice AI — Your Shop. Your Language. Your Voice.</strong>
 </p>
+
+
+## 🐳 Run locally with Docker (Hackathon setup)
+
+DukaanVoice AI includes Docker Compose so the application can be started with one command.
+
+### Prerequisites
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/) or Docker Engine with Docker Compose
+- Git
+- No API key is required to start and view the app's main interface. AI-powered features may report a key-not-configured state until a key is supplied.
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/thakurakshat1008-coder/Dukaan-Voice.git
+cd Dukaan-Voice
+```
+
+### 2. Build and run
+```bash
+docker compose up --build
+```
+
+### 3. Open the app
+Open **http://localhost:3000**. Port 3000 on your computer is mapped to port 3000 in the container.
+
+### Optional: configure Gemini AI
+The app starts without secrets. To enable server-side Gemini features, create a local `.env` file (never commit it) with:
+```env
+GEMINI_API_KEY=your_actual_gemini_api_key
+```
+Then run `docker compose up --build` again. The `.env.example` file provides placeholders. Never commit actual keys.
+
+### Docker commands
+| Command | Purpose |
+|---|---|
+| `docker compose up --build` | Build and start |
+| `docker compose up -d` | Start in background |
+| `docker compose logs -f` | Follow logs |
+| `docker compose ps` | Check status |
+| `docker compose down` | Stop and remove container |
+
+### Docker files
+- `Dockerfile` — production image build.
+- `docker-compose.yml` — container configuration and port mapping.
+- `.dockerignore` — excludes local secrets and unnecessary files from the build context.
+
+### Hackathon launch checklist
+- [x] Compose file for one-command launch is included.
+- [x] App is exposed on port 3000.
+- [x] App can start without an API key; key-dependent features may show a not-configured state.
+- [x] `.env.example` contains placeholder configuration, not real secrets.
+- [x] README includes Docker instructions and local URL.
+- [ ] Verify repository visibility is **Public** in GitHub settings.
+- [ ] Test the Docker build and startup locally; confirm the main application screen loads at http://localhost:3000.
+- [ ] Add genuine screenshots of the running app if available.
+
+<sub>Docker configuration is provided, but local build/startup verification is still required before submission. Checklist items are not claims that tests have been performed.</sub>
