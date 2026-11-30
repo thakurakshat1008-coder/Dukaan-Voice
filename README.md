@@ -1,4 +1,8 @@
-# 🎙️ DukaanVoice AI
+<p align="center">
+  <img src="assets/dukaanvoice-logo.svg" alt="DukaanVoice AI logo" width="180"/>
+</p>
+
+<h1 align="center">DukaanVoice AI</h1>
 
 <p align="center">
   <strong>Your Shop. Your Language. Your Voice.</strong><br/>
