@@ -5,7 +5,7 @@ COPY package.json bun.lock ./
 # Vite 8 currently declares an optional peer range that conflicts with the
 # esbuild version in this project's package.json. Use npm's legacy peer
 # resolution for this container build without modifying application dependencies.
-RUN npm install --legacy-peer-deps
+RUN npm install --legacy-peer-deps && npm install --legacy-peer-deps --no-save react-is
 COPY . .
 RUN npm run build
 
