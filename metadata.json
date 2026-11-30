@@ -1,0 +1,6 @@
+{
+  "name": "DukaanVoice AI",
+  "description": "AI-powered voice-first business assistant for Indian kirana shopkeepers and local retailers to manage sales, udhaar, inventory, payments, and analytics in Hindi, English, and Hinglish.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
